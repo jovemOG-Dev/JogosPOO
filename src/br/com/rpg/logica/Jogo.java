@@ -14,6 +14,7 @@ public class Jogo {
         System.out.print("Digite o nome do seu herói: ");
         String nomeHeroi = sc.nextLine();
         Jogador jogador = new Jogador(nomeHeroi);
+        jogador.escolherEquipamento();
 
         // 2. Lista de Inimigos (Objetivo 6)
         List<Inimigo> horda = new ArrayList<>();
