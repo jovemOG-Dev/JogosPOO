@@ -30,9 +30,10 @@ public class Jogador extends Criatura {
         int n = 0;
         for(Arma arma : armas){
             n++;
-            System.out.print(n + ")");
+            System.out.print(n + ") ");
             arma.descricao();
         }
+        System.out.print("\nArma escolhida: ");
         int escolha = sc.nextInt();
         while( escolha < 1 || escolha > n ){
             System.out.println("Número inválido, digite novamente:");
@@ -44,12 +45,12 @@ public class Jogador extends Criatura {
 
     @Override
     public void fraseDeApresentacao() {
-        System.out.println("Não contava com minha astúcia!");
+        System.out.println("Pelo Corinthians!");
     }
 
     @Override
     public void fraseDeMorte() {
-        System.out.println("Pipipipipipipipipi");
+        System.out.println("Fiel... Até o fim...");
     }
     
 }

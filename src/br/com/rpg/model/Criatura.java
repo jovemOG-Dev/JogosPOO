@@ -30,6 +30,11 @@ public abstract class Criatura {
         System.out.println( this.nome + " está com " + this.vida + " de vida." );
     }
 
+    public String getNome() {
+        return nome;
+    }
 
-
+    public void setVida(int vida) {
+        this.vida = vida;
+    }
 }
