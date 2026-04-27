@@ -1,3 +1,9 @@
+package br.com.rpg.entidades;
+
+import br.com.rpg.itens.*;
+import br.com.rpg.model.Arma;
+import br.com.rpg.model.Criatura;
+
 import java.util.Scanner;
 
 public class Jogador extends Criatura {

@@ -1,6 +1,8 @@
+package br.com.rpg.entidades;
+
+import br.com.rpg.itens.Escudo;
+
 public class Demonion extends Inimigo {
-
-
     public Demonion() {
         super("Demonion", 500, 200, new Escudo(10) );
     }

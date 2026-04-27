@@ -1,3 +1,5 @@
+package br.com.rpg.entidades;
+
 public class Malignus extends Inimigo {
 
     public Malignus() {

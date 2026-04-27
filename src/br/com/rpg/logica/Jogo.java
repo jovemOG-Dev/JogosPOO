@@ -1,3 +1,9 @@
+package br.com.rpg.logica;
+
+import br.com.rpg.entidades.Demonion;
+import br.com.rpg.entidades.Jogador;
+import br.com.rpg.model.Criatura;
+
 public class Jogo {
     public static void main(String[] args){
         

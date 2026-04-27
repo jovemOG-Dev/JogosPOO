@@ -1,3 +1,8 @@
+package br.com.rpg.entidades;
+
+import br.com.rpg.model.Criatura;
+import br.com.rpg.model.Defesa;
+
 public abstract class Inimigo extends Criatura {
 
     private int ataque;
