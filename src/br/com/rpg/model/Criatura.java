@@ -1,3 +1,5 @@
+package br.com.rpg.model;
+
 public abstract class Criatura {
 
     private final String nome;

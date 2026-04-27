@@ -1,3 +1,7 @@
+package br.com.rpg.itens;
+
+import br.com.rpg.model.Defesa;
+
 public class Escudo extends Defesa {
     private int reducao;
 

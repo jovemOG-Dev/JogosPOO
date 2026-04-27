@@ -1,3 +1,7 @@
+package br.com.rpg.itens;
+
+import br.com.rpg.model.Defesa;
+
 import java.util.Random;
 public class Esquiva extends Defesa {
 
